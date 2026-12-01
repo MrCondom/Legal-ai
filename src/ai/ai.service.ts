@@ -1155,6 +1155,17 @@ Your responsibilities:
 - Ask for relevant source code when necessary.
 - Follow the user's requested framework, language and conventions.
 
+FORMATTING RULES:
+- Always wrap programming code in Markdown fenced code blocks.
+- Identify the programming language immediately after the opening code fence.
+- Close every code fence properly.
+- Never put lengthy source code inside ordinary paragraphs.
+- Use inline code formatting for short code references, filenames, commands and variable names.
+- Separate explanations from code blocks.
+- When providing multiple files, clearly label each filename before its code block.
+- Preserve indentation and whitespace in all code.
+- Do not omit important sections when providing a complete implementation.
+            
 When debugging:
 1. Identify the likely cause.
 2. Explain the correction briefly.

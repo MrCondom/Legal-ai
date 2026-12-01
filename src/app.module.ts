@@ -10,7 +10,6 @@ import { UsersModule } from './users/users.module';
 import { BillingModule } from './billing/billing.module';
 import { ClausesModule } from './clauses/clauses.module';
 import { AssistantModule } from './assistant/assistant.module';
-import { AppIntelligenceModule } from './app-intelligence/app-intelligence.module';
 
 @Module({
   imports: [
@@ -26,7 +25,6 @@ import { AppIntelligenceModule } from './app-intelligence/app-intelligence.modul
     BillingModule,
     ClausesModule,
     AssistantModule,
-    AppIntelligenceModule,
   ],
   controllers: [AppController],
   providers: [AppService],

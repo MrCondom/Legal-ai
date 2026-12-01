@@ -76,6 +76,37 @@ export class JaxChatController {
   }
 
   // ==================================================
+  // JAXCHAT — LIVE WEB SEARCH
+  // ==================================================
+
+  @Post('web-search')
+  async webSearch(
+    @Body()
+    body: {
+      messages: Array<{
+        role: 'user' | 'assistant';
+        content: string;
+      }>;
+    },
+  ) {
+    if (!body || !Array.isArray(body.messages)) {
+      throw new BadRequestException(
+        'Messages are required.',
+      );
+    }
+
+    const response =
+      await this.aiService.askJaxChatWithWebSearch(
+        body.messages,
+      );
+
+    return {
+      success: true,
+      response,
+    };
+  }
+  
+  // ==================================================
   // JAXIMAGE — IMAGE GENERATION
   // ==================================================
 

@@ -1,0 +1,3 @@
+DROP TABLE IF EXISTS "ResearchReport";
+
+DROP TABLE IF EXISTS "ManagedApp";
