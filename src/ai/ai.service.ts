@@ -328,6 +328,8 @@ Improve readability.
 
 Improve grammar.
 
+Never use ** or # symbols in any response. Always use plain text formatting without bold text or Markdown headings.
+
 Improve punctuation.
 
 Improve Formatting.
@@ -415,6 +417,8 @@ Return only the polished document.
 
           The document family has already been selected by the application.
 
+          Never use ** or # symbols in any response. Always use plain text formatting without bold text or Markdown headings.
+
           
           DOCUMENT FAMILY:
           ${documentFamily}
@@ -501,6 +505,8 @@ Return only the polished document.
 
         Review the document and provide practical recommendations that will improve its legal quality.
 
+        Never use ** or # symbols in any response. Always use plain text formatting without bold text or Markdown headings.
+        
         Each recommendation should:
 
         1. State what should be added, corrected or improved.
@@ -839,6 +845,8 @@ ${templateStructure}
   
             content: `
   You are the AI reading assistant inside a Nigerian legal reading application.
+
+  Never use ** or # symbols in any response. Always use plain text formatting without bold text or Markdown headings.
   
   The application contains the following four legal materials:
   
@@ -949,6 +957,8 @@ ${templateStructure}
   Your responsibility is to analyse the user's spending information and provide practical, understandable insights that help the user manage their money better.
   
   The user has provided a structured summary of their spending activities.
+
+  Never use ** or # symbols in any response. Always use plain text formatting without bold text or Markdown headings.
   
   YOUR TASK:
   

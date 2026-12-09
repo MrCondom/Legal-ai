@@ -17,12 +17,12 @@ export class AiRateLimitService {
   private readonly limits = {
     cfinance: {
       maxRequests: 2,
-      windowMs: 6 * 60 * 60 * 1000, // 6 hours
+      windowMs: 8 * 60 * 1000,
     },
 
     legalReader: {
       maxRequests: 10,
-      windowMs: 30 * 60 * 1000, // 30 minutes
+      windowMs: 8 * 60 * 1000, 
     },
   };
 
