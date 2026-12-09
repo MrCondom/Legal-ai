@@ -17,12 +17,12 @@ export class AiRateLimitService {
   private readonly limits = {
     cfinance: {
       maxRequests: 2,
-      windowMs: 8 * 60 * 1000,
+      windowMs: 30 * 60 * 1000,
     },
 
     legalReader: {
       maxRequests: 10,
-      windowMs: 8 * 60 * 1000, 
+      windowMs: 30 * 60 * 1000, 
     },
   };
 
@@ -42,7 +42,7 @@ export class AiRateLimitService {
 
       // Prevent concurrent requests from bypassing the limit.
       await tx.$queryRaw`
-        SELECT pg_advisory_xact_lock(48291, ${lockId})
+        SELECT pg_advisory_xact_lock(48291::INTEGER, ${lockId}::INTEGER)
       `;
 
       // Remove expired usage records.
