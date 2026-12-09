@@ -41,7 +41,7 @@ export class AiRateLimitService {
     await this.prisma.$transaction(async (tx) => {
 
       // Prevent concurrent requests from bypassing the limit.
-      await tx.$queryRaw`
+      await tx.$executeRaw`
         SELECT pg_advisory_xact_lock(48291::INTEGER, ${lockId}::INTEGER)
       `;
 
